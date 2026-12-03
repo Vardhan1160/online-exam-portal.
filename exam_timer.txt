@@ -1,0 +1,8 @@
+Online Exam Portal
+
+Feature: Exam Timer
+
+1. Display countdown timer.
+2. Start timer when exam begins.
+3. Submit exam when time expires.
+4. Display remaining time.
